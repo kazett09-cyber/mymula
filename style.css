@@ -1,0 +1,373 @@
+
+body {
+    margin: 0;
+    font-family:"Montserrat", sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    overflow-x: hidden;
+
+}
+
+.utama {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.name {
+    font-size: 60px;
+   
+    margin: 0;
+    text-shadow: 0 0 15px aliceblue;
+}
+
+
+.desc {
+    margin: 20px 0;
+    color:rgba(255, 255, 255, 0.635);
+    font-size: 18px;
+}
+
+.btn {
+    text-decoration: none;
+    color: rgb(3, 3, 3);
+    background-color: aliceblue;
+    border: 1px solid rgba(255, 255, 255, 0);
+    border-radius: 10px;
+    padding: 10px 25px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: rgba(255, 255, 255, 0);
+    color: aliceblue;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.tagline{
+    color: rgb(91, 90, 118);
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    padding: 15px 0;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.navbar a {
+    color: rgb(91, 90, 118);
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 14px;
+ 
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: rgb(255, 255, 255);
+    transform: translateY(-5px);
+}
+
+/* SECTION */
+.section {
+    min-height: 100vh;
+    padding: 120px 80px;
+    text-align: center;
+}
+
+/* pendidkan */
+
+.edu-list {
+    max-width: 1100px;
+    margin: 60px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.edu-item {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    
+}
+
+.edu-item input {
+    display: none;
+}
+
+/* logo */
+.edu-logo img {
+    width: 230px;
+    filter: drop-shadow(0 0 40px rgba(240, 248, 255, 0.189));
+    transition: 0.4s ;
+    cursor: pointer;
+}
+.edu-logo img:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 70px rgba(240, 248, 255, 0.398));
+    transition: 0.4s ;
+    cursor: pointer;
+}
+
+.edu-title {
+    margin-top: 30px;
+    font-size: 29px;
+   
+    transition: 0.3s;
+  
+}
+
+/* deskripsi awalnya tersembunyi */
+.edu-desc {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s;
+    opacity: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.632);
+}
+
+.edu-item input:checked + .edu-logo img {
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+.edu-item input:checked ~ .edu-desc {
+    max-height: 200px;
+    opacity: 1;
+}
+
+
+/* hobi */
+
+.hobi-list {
+    max-width: 1100px;
+    margin: 60px auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.hobi-item {
+    filter: brightness(0) invert(1);
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+   
+    
+}
+
+.hobi-item input {
+    display: none;
+}
+
+/* logo */
+
+.hobi-logo img {
+    width: 200px;
+    filter: drop-shadow(0 0 40px rgba(240, 248, 255, 0.355));
+    transition: 0.4s ;
+    cursor: pointer;
+    
+}
+.hobi-logo img:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 50px rgba(240, 248, 255, 0.782));
+    transition: 0.4s ;
+    cursor: pointer;
+}
+
+.hobi-title {
+    margin-top: 30px;
+    font-size: 29px;
+    
+    transition: 0.3s;
+  
+}
+
+/* deskripsi awalnya tersembunyi */
+.hobi-desc {
+    color: rgba(255, 255, 255, 0.632);
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s;
+    opacity: 0;
+    font-size: 14px;
+}
+
+.hobi-item input:checked + .hobi-logo img {
+    width: 150px;
+    margin-bottom: 15px;
+    
+}
+
+.hobi-item input:checked ~ .hobi-desc {
+    max-height: 200px;
+    opacity: 1;
+}
+
+/* about */
+.profile-photo {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.profile-photo img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 40px rgba(240, 248, 255, 0.189);
+    transition: 0.3s;
+}
+
+.profile-photo img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 70px rgba(240, 248, 255, 0.35);
+}
+
+.social-section {
+    text-align: center;
+    margin: 10px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.social-icons a {
+    font-size: 20px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-5px);
+    text-shadow: 0 0 20px white;
+}
+/* personal */
+.personal-section {
+    min-height: 100vh;
+    
+    align-items: center;
+    justify-content: center;
+    padding:10%;
+}
+
+.personal-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+}
+
+/* FOTO */
+.personal-image img {
+    width: 280px;
+    border-radius: 25px;
+    object-fit: cover;
+    box-shadow: 0 0 50px rgba(255,255,255,0.12);
+    transition: 0.4s ease;
+}
+
+.personal-image img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 80px rgba(255,255,255,0.2);
+}
+
+/* INFO */
+.personal-info h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+
+
+.personal-desc {
+    line-height: 1.7;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+.personal-details p {
+    margin: 8px 0;
+    
+}
+
+/* playlist*/
+.little-desc{
+    padding-bottom: 10px;
+    color: rgb(91, 90, 118);
+}
+.song-box{
+    padding-top: 10px;
+}
+
+/* SECTION CONTACT */
+#contact {
+    padding: 100px;
+    text-align: center;
+}
+
+#contact h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+
+/* CONTAINER LIST */
+.kontak-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+}
+
+/* ITEM */
+.kontak-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s ease;
+    filter: brightness(0) invert(1);
+}
+
+
+
+/* IKON */
+.kontak-ikon img {
+    height: 80px;
+    padding-top: 50px;
+    transition: 0.3s ease;
+    filter: drop-shadow(0 0 40px rgba(240, 248, 255, 0.559));
+}
+
+/* HOVER EFFECT */
+.kontak-item:hover .kontak-ikon img {
+    transform: translateY(-5px);
+    filter: drop-shadow(0 0 50px rgba(240, 248, 255, 0.882));
+}
+
